@@ -5,8 +5,8 @@
 **Course Name:** C Programming  
 **Course Outcome:** CO5  
 **Assignment:** 5  
-**Student Name:** Yukesh Babu V 
-**Register Number:** 1914260115  
+**Student Name:** saravanavel I 
+**Register Number:** 1913260016
 **Compiler:** OnlineGDB – C Compiler  
 **Programming Language:** C
 
